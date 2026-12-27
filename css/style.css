@@ -1,0 +1,37 @@
+*{box-sizing:border-box}
+body,h1,h2,h3,p{margin:0}
+body{font:14px/1.75 Lora,Georgia,serif;color:#666}
+a,button{color:inherit;text-decoration:none;cursor:pointer}
+button,input,textarea{font:inherit}
+button{border:0;padding:0;background:none}
+a:hover,button:hover,[aria-current=page]{color:#e11515}
+img{display:block;max-width:100%}
+i,#social{font:normal 16px Icons}
+.wrap{width:min(1146px,85%);margin:auto}
+#header{background:white;position:relative;z-index:5}
+#top,#bar,#tools,#social,#navigation,.caption{display:flex;align-items:center;justify-content:space-between}
+#top{position:relative;height:110px;border-bottom:1px dashed #bbb}
+#logo{position:absolute;left:50%;transform:translateX(-50%)}
+#tools,#social{gap:20px}
+#tools,#tools button,#navigation,#navigation button{text-transform:uppercase;font-weight:bold}
+#tools{font-size:11px}
+#bar{height:80px;position:relative}
+#navigation{gap:44px}
+#toggle{display:none}
+.drop{position:relative;line-height:80px}
+.drop>div,.panel,#searchField{background:white;position:absolute;box-shadow:0 4px 16px #0002;z-index:8;padding:15px 22px;line-height:2.5}
+.drop>div{display:none;min-width:200px;left:0;top:100%;font-size:12px}
+.drop:hover>div,.drop:focus-within>div,.drop.open>div,.drop a,#columns div>a{display:block}
+.panel{top:80px;right:0;width:min(310px,100%);max-height:60vh;overflow:auto}
+#searchField{right:32px;max-width:75%;padding:3px 12px;border:1px solid #ccc}
+#banner,#hero{background:center/cover no-repeat;color:white;text-align:center}
+#banner{background-image:url(../images/bg/page-banner.jpg);padding:150px 0}
+#banner h1{font-size:40px;line-height:1;text-transform:uppercase}
+#footer{background:#252525 url(../images/bg/footer-bg.png) center/cover;color:#ccc}
+#columns{display:grid;grid-template-columns:2fr 1fr 1fr 2fr;gap:28px;padding:80px 0;line-height:2.2}
+#columns h3{margin:15px 0;color:white;font-size:20px}
+#columns img{margin-bottom:18px}
+#credit{text-align:center;padding:18px;border-top:1px solid #ffffff30}
+.button{display:inline-block;color:white;background:#4d4d4d;padding:6px 23px;border-radius:5px;font-weight:bold;text-transform:uppercase;font-size:13px}
+.button:hover{color:white;background:#83a931}
+#notice:not(:empty){position:fixed;bottom:20px;left:50%;transform:translateX(-50%);padding:12px 22px;color:white;background:#222;z-index:9;text-align:center}
