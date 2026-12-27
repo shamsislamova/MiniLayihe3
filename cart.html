@@ -1,61 +1,113 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Christ | Cart</title>
-<link rel="icon" href="images/favicon.ico">
-<link rel="stylesheet" href="css/fonts.css">
-<link rel="stylesheet" href="css/style.css">
-<link rel="stylesheet" href="css/responsive.css">
-</head>
-<body id="cart">
-<header id="header">
-<div id="top" class="wrap">
-<div id="social">
-<a href="https://www.facebook.com/" aria-label="Facebook">&#xf09a;</a>
-<a href="https://x.com/" aria-label="Twitter">&#xf099;</a>
-<a href="https://www.linkedin.com/" aria-label="LinkedIn">&#xf0e1;</a>
-<a href="https://www.instagram.com/" aria-label="Instagram">&#xf16d;</a>
-<a href="https://www.pinterest.com/" aria-label="Pinterest">&#xf231;</a>
-</div>
-<a id="logo" href="index.html"><img src="images/logo.png" width="113" height="60" alt="Christ"></a>
-<div id="tools">
-<button id="accountButton" aria-expanded="false">My Account</button>
-<a href="wishlist.html">Wishlist</a>
-<button id="basket" aria-label="Cart" aria-expanded="false"><i>&#xf07a;</i><sup id="count">0</sup></button>
-</div>
-<div id="accountPanel" class="panel" hidden>Guest · <a href="wishlist.html">Wishlist</a> · <a href="cart.html">Cart</a></div>
-<div id="cartPanel" class="panel" hidden><div id="summary"></div><a class="button" href="cart.html">View Cart</a></div>
-</div>
-<div id="bar" class="wrap">
-<button id="toggle" aria-label="Menu" aria-expanded="false"><i>&#xf0c9;</i></button>
-<nav id="navigation" aria-label="Main">
-<a href="index.html">Home</a>
-<div class="drop"><a href="shop.html">Shop</a><div><a href="shop.html">Shop page</a><a href="product-details.html">Product details</a></div></div>
-<a href="index.html#about">About</a>
-<div class="drop"><button id="pages" aria-expanded="false">Pages</button><div><a href="cart.html">Cart</a><a href="wishlist.html">Wishlist</a><a href="product-details.html">Product details</a></div></div>
-<a href="index.html#blog">Blog</a>
-<a href="contact.html">Contact</a>
-</nav>
-<button id="search" aria-label="Search" aria-expanded="false"><i>&#xf002;</i></button>
-<input hidden id="searchField" type="search" placeholder="Search..." aria-label="Search products">
-</div>
-</header>
-<main id="main"><section id="banner"><h1>Cart</h1></section><section class="wrap" id="lists"><div id="cartRows"></div><h2 id="total"></h2><a class="button" href="shop.html">Continue Shopping</a></section>
-</main>
-<footer id="footer">
-<div class="wrap" id="columns">
-<div id="about"><a href="index.html"><img src="images/footer-logo.png" alt="Christ"></a><p>Christ brings candles, festive decorations and thoughtful gifts together for the holiday season.</p></div>
-<div><h3>Information</h3><a href="index.html#about">About us</a><a href="shop.html">Shop</a><a href="wishlist.html">Wishlist</a><a href="cart.html">Cart</a><a href="contact.html">Contact us</a></div>
-<div><h3>Categories</h3><a href="product-details.html?id=4">Costumes</a><a href="product-details.html?id=1">Lights</a><a href="product-details.html?id=2">Christmas Trees</a><a href="shop.html">Decorations</a></div>
-<div><h3>Contact Us</h3><p>Address: House 09, Road 3, Dhaka</p><a href="tel:+9985478565">Phone: +99 854 785 65</a><a href="mailto:christ@email.com">Email: christ@email.com</a></div>
-</div>
-<p id="credit">Powered by <a href="https://hastech.company/">HasTech</a>.</p>
-</footer>
-<output id="notice" aria-live="polite"></output>
-<script src="js/main.js"></script>
-<script src="js/cart.js"></script>
-<script src="js/wishlist.js"></script>
-
-</body></html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Christ | Cart</title>
+    <link rel="icon" href="images/favicon.ico" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body id="cart">
+    <header id="header">
+      <div id="top" class="wrap">
+        <div id="social">
+          <a href="https://www.facebook.com/" aria-label="Facebook">&#xf09a;</a>
+          <a href="https://x.com/" aria-label="Twitter">&#xf099;</a>
+          <a href="https://www.linkedin.com/" aria-label="LinkedIn">&#xf0e1;</a>
+          <a href="https://www.instagram.com/" aria-label="Instagram">&#xf16d;</a>
+          <a href="https://www.pinterest.com/" aria-label="Pinterest">&#xf231;</a>
+        </div>
+        <a id="logo" href="index.html"
+          ><img src="images/logo.png" width="113" height="60" alt="Christ"
+        /></a>
+        <div id="tools">
+          <button id="accountButton" aria-expanded="false">My Account</button>
+          <a href="wishlist.html">Wishlist</a>
+          <button id="basket" aria-label="Cart" aria-expanded="false">
+            <i>&#xf07a;</i><sup id="count">0</sup>
+          </button>
+        </div>
+        <div id="accountPanel" class="panel" hidden>
+          Guest · <a href="wishlist.html">Wishlist</a> · <a href="cart.html">Cart</a>
+        </div>
+        <div id="cartPanel" class="panel" hidden>
+          <div id="summary"></div>
+          <a class="button" href="cart.html">View Cart</a>
+        </div>
+      </div>
+      <div id="bar" class="wrap">
+        <button id="toggle" aria-label="Menu" aria-expanded="false"><i>&#xf0c9;</i></button>
+        <nav id="navigation" aria-label="Main">
+          <a href="index.html">Home</a>
+          <div class="drop">
+            <a href="shop.html">Shop</a>
+            <div>
+              <a href="shop.html">Shop page</a><a href="product-details.html">Product details</a>
+            </div>
+          </div>
+          <a href="index.html#about">About</a>
+          <div class="drop">
+            <button id="pages" aria-expanded="false">Pages</button>
+            <div>
+              <a href="cart.html">Cart</a><a href="wishlist.html">Wishlist</a
+              ><a href="product-details.html">Product details</a>
+            </div>
+          </div>
+          <a href="index.html#blog">Blog</a>
+          <a href="contact.html">Contact</a>
+        </nav>
+        <button id="search" aria-label="Search" aria-expanded="false"><i>&#xf002;</i></button>
+        <input
+          hidden
+          id="searchField"
+          type="search"
+          placeholder="Search..."
+          aria-label="Search products"
+        />
+      </div>
+    </header>
+    <main id="main">
+      <section id="banner"><h1>Cart</h1></section>
+      <section class="wrap" id="lists">
+        <div id="cartRows"></div>
+        <h2 id="total"></h2>
+        <a class="button" href="shop.html">Continue Shopping</a>
+      </section>
+    </main>
+    <footer id="footer">
+      <div class="wrap" id="columns">
+        <div id="about">
+          <a href="index.html"><img src="images/footer-logo.png" alt="Christ" /></a>
+          <p>
+            Christ brings candles, festive decorations and thoughtful gifts together for the holiday
+            season.
+          </p>
+        </div>
+        <div>
+          <h3>Information</h3>
+          <a href="index.html#about">About us</a><a href="shop.html">Shop</a
+          ><a href="wishlist.html">Wishlist</a><a href="cart.html">Cart</a
+          ><a href="contact.html">Contact us</a>
+        </div>
+        <div>
+          <h3>Categories</h3>
+          <a href="product-details.html?id=4">Costumes</a><a href="product-details.html?id=1">Lights</a
+          ><a href="product-details.html?id=2">Christmas Trees</a><a href="shop.html">Decorations</a>
+        </div>
+        <div>
+          <h3>Contact Us</h3>
+          <p>Address: House 09, Road 3, Dhaka</p>
+          <a href="tel:+9985478565">Phone: +99 854 785 65</a
+          ><a href="mailto:christ@email.com">Email: christ@email.com</a>
+        </div>
+      </div>
+      <p id="credit">Powered by <a href="https://hastech.company/">HasTech</a>.</p>
+    </footer>
+    <output id="notice" aria-live="polite"></output>
+    <script src="js/main.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/wishlist.js"></script>
+  </body>
+</html>

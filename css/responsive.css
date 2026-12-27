@@ -1,76 +1,256 @@
-@media(min-width:1601px){
- #hero{padding:280px 0}
- #banner{padding:230px 0}
+@media (min-width: 1601px) {
+  #hero {
+    padding: 280px 0;
+  }
+  #banner {
+    padding: 230px 0;
+  }
 }
-@media(max-width:1199px){
- .wrap{width:92%}
- #hero{padding:160px 0}
- #navigation{gap:32px}
- #columns{grid-template-columns:1.5fr 1fr 1fr 1.5fr}
+@media (max-width: 1199px) {
+  .wrap {
+    width: 92%;
+  }
+  #hero {
+    padding: 160px 0;
+  }
+  #navigation {
+    gap: 32px;
+  }
+  #columns {
+    grid-template-columns: 1.5fr 1fr 1fr 1.5fr;
+  }
 }
-@media(max-width:991px){
- #hero,#banner{padding:120px 0}
- #offer h1{font-size:80px}
- #offer h2{font-size:44px}
- #details,#columns,.grid{grid-template-columns:1fr 1fr}
- #details{grid-template-columns:1fr}
- #gallery{max-width:600px;margin:auto;width:100%}
- #contactBox{padding:40px;gap:36px}
- #columns{gap:24px}
- #navigation{gap:26px}
+@media (max-width: 991px) {
+  #hero,
+  #banner {
+    padding: 120px 0;
+  }
+  #offer h1 {
+    font-size: 80px;
+  }
+  #offer h2 {
+    font-size: 44px;
+  }
+  #details,
+  #columns,
+  .grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  #details {
+    grid-template-columns: 1fr;
+  }
+  #gallery {
+    max-width: 600px;
+    margin: auto;
+    width: 100%;
+  }
+  #contactBox {
+    padding: 40px;
+    gap: 36px;
+  }
+  #columns {
+    gap: 24px;
+  }
+  #navigation {
+    gap: 26px;
+  }
 }
-@media(max-width:767px){
- .wrap{width:90%}
- #top{height:auto;flex-direction:column;padding:16px 0;gap:12px}
- #logo{position:static;transform:none;order:-1}
- #social{gap:16px}
- #tools{gap:16px}
- #bar{height:54px}
- #toggle{display:block}
- #toggle i{font-size:22px}
- #navigation{display:none;position:absolute;top:100%;left:0;width:100%;background:white;box-shadow:0 8px 16px #0002;max-height:65vh;overflow:auto}
- #navigation.open{display:block}
- #navigation a,#navigation button{display:block;padding:10px 20px;border-bottom:1px solid #eee;width:100%;text-align:left}
- .drop{line-height:1.75}
- .drop>div{position:static;box-shadow:none;padding:0 12px}
- .drop:first-of-type>div{display:block}
- .drop:last-of-type>div{display:none}
- .drop:last-of-type.open>div{display:block}
- .panel{top:100%}
- #banner{padding:78px 0}
- #banner h1{font-size:30px}
- #hero{padding:90px 0}
- #offer h1{font-size:clamp(36px,8.5vw,64px)}
- #offer h2{font-size:30px}
- #offer p{font-size:16px;line-height:1.6}
- #offer a{font-size:12px;padding:6px 20px}
- #dots{bottom:12px}
- #promos{grid-template-columns:1fr;margin-top:60px}
- #promos h2{font-size:clamp(20px,5vw,36px)}
- #promos a{font-size:11px;padding:2px 12px}
- #catalog,#lists,#details,#featured,#reviews,#newsletter,#blog,#columns{padding:60px 0}
- .grid{gap:36px 18px}
- .title{font-size:28px;margin-bottom:36px}
- #contactBox{grid-template-columns:1fr;padding:24px;margin-top:50px}
- #map{margin-top:0;height:360px}
- #columns{grid-template-columns:1fr 1fr}
- #actions{font-size:13px}
- #tabs button{font-size:12px;margin-right:12px}
- #thumbs{gap:6px}
- #pagination{margin-top:42px}
+@media (max-width: 767px) {
+  .wrap {
+    width: 90%;
+  }
+  #top {
+    height: auto;
+    flex-direction: column;
+    padding: 16px 0;
+    gap: 12px;
+  }
+  #logo {
+    position: static;
+    transform: none;
+    order: -1;
+  }
+  #social {
+    gap: 16px;
+  }
+  #tools {
+    gap: 16px;
+  }
+  #bar {
+    height: 54px;
+  }
+  #toggle {
+    display: block;
+  }
+  #toggle i {
+    font-size: 22px;
+  }
+  #navigation {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    background: white;
+    box-shadow: 0 8px 16px #0002;
+    max-height: 65vh;
+    overflow: auto;
+  }
+  #navigation.open {
+    display: block;
+  }
+  #navigation a,
+  #navigation button {
+    display: block;
+    padding: 10px 20px;
+    border-bottom: 1px solid #eee;
+    width: 100%;
+    text-align: left;
+  }
+  .drop {
+    line-height: 1.75;
+  }
+  .drop > div {
+    position: static;
+    box-shadow: none;
+    padding: 0 12px;
+  }
+  .drop:first-of-type > div {
+    display: block;
+  }
+  .drop:last-of-type > div {
+    display: none;
+  }
+  .drop:last-of-type.open > div {
+    display: block;
+  }
+  .panel {
+    top: 100%;
+  }
+  #banner {
+    padding: 78px 0;
+  }
+  #banner h1 {
+    font-size: 30px;
+  }
+  #hero {
+    padding: 90px 0;
+  }
+  #offer h1 {
+    font-size: clamp(36px, 8.5vw, 64px);
+  }
+  #offer h2 {
+    font-size: 30px;
+  }
+  #offer p {
+    font-size: 16px;
+    line-height: 1.6;
+  }
+  #offer a {
+    font-size: 12px;
+    padding: 6px 20px;
+  }
+  #dots {
+    bottom: 12px;
+  }
+  #promos {
+    grid-template-columns: 1fr;
+    margin-top: 60px;
+  }
+  #promos h2 {
+    font-size: clamp(20px, 5vw, 36px);
+  }
+  #promos a {
+    font-size: 11px;
+    padding: 2px 12px;
+  }
+  #catalog,
+  #lists,
+  #details,
+  #featured,
+  #reviews,
+  #newsletter,
+  #blog,
+  #columns {
+    padding: 60px 0;
+  }
+  .grid {
+    gap: 36px 18px;
+  }
+  .title {
+    font-size: 28px;
+    margin-bottom: 36px;
+  }
+  #contactBox {
+    grid-template-columns: 1fr;
+    padding: 24px;
+    margin-top: 50px;
+  }
+  #map {
+    margin-top: 0;
+    height: 360px;
+  }
+  #columns {
+    grid-template-columns: 1fr 1fr;
+  }
+  #actions {
+    font-size: 13px;
+  }
+  #tabs button {
+    font-size: 12px;
+    margin-right: 12px;
+  }
+  #thumbs {
+    gap: 6px;
+  }
+  #pagination {
+    margin-top: 42px;
+  }
 }
-@media(max-width:575px){
- .grid,#columns{grid-template-columns:1fr}
- #columns{gap:12px}
- .line{gap:12px}
- #subscription input{width:95%;margin-bottom:12px}
- #pagination button{width:30px}
- #promos h2{margin-bottom:8px}
- #offer{padding:0 12px}
- #contactBox{padding:20px}
- #contactBox article,#contactBox form{min-width:0;overflow-wrap:anywhere}
- #buy{gap:8px}
- #add{padding:6px 15px}
- #details{gap:24px}
+@media (max-width: 575px) {
+  .grid,
+  #columns {
+    grid-template-columns: 1fr;
+  }
+  #columns {
+    gap: 12px;
+  }
+  .line {
+    gap: 12px;
+  }
+  #subscription input {
+    width: 95%;
+    margin-bottom: 12px;
+  }
+  #pagination button {
+    width: 30px;
+  }
+  #promos h2 {
+    margin-bottom: 8px;
+  }
+  #offer {
+    padding: 0 12px;
+  }
+  #contactBox {
+    padding: 20px;
+  }
+  #contactBox article,
+  #contactBox form {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  #buy {
+    gap: 8px;
+  }
+  #add {
+    padding: 6px 15px;
+  }
+  #details {
+    gap: 24px;
+  }
 }
-@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto;
+  }
+}
