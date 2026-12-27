@@ -50,3 +50,33 @@ i,#social{font:normal 16px Icons}
 #pagination{text-align:center;margin-top:80px}
 #pagination button{width:34px;height:36px;border:1px solid #ddd;margin:2px}
 #pagination [aria-current=page]{color:white;background:#e11515}
+#hero{padding:200px 0;position:relative;background-color:#342823;background-image:url(../images/hero/1.jpg)}
+#offer{max-width:950px;margin:auto;padding:0 30px}
+#offer h2{font-size:50px;line-height:1;margin-bottom:3px}
+#offer h1{font-size:100px;line-height:1;margin-bottom:14px}
+#offer p{font-size:20px;line-height:32px;margin-bottom:31px}
+#offer a,#promos a{display:inline-block;border:2px solid;border-radius:10px;padding:10px 35px;font-size:15px;line-height:24px;text-transform:uppercase;letter-spacing:1.5px;font-weight:bold}
+#offer a:hover,#promos a:hover{background:white;color:#e11515}
+#dots{position:absolute;bottom:30px;width:100%}
+#dots button{border:1px solid white;border-radius:50%;width:20px;height:20px;margin:5px;padding:5px}
+#dots [aria-pressed=true]{background:white content-box}
+#promos{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin:120px auto 0}
+#promos article{position:relative}
+#promos img,#blog img{width:100%}
+#promos article div{position:absolute;top:50%;transform:translateY(-50%);left:8%;color:#333}
+#promos article:first-child div{left:auto;right:6%;color:white}
+#promos h2{font-size:clamp(18px,2.7vw,40px);line-height:1.1;margin-bottom:20px}
+#promos em{color:#e11515}
+#promos a{padding:5px 18px;font-size:13px}
+#featured,#reviews,#newsletter,#blog{padding:100px 0}
+.title{font-size:36px;line-height:1.25;padding-bottom:23px;text-align:center;color:#444;background:url(../images/section-title-bg.png) center bottom no-repeat;margin-bottom:60px}
+#reviews,#blog{background-color:#edf2f5}
+#reviews{background-image:url(../images/bg/testimonial.png);background-position:center;background-size:cover}
+#reviews,#newsletter{text-align:center}
+#reviews img{margin:auto;border-radius:50%}
+#quote,#newsletter p{margin:25px auto;width:min(85%,740px);font-size:17px}
+#reviews button{font-size:26px;width:42px}
+#subscription input{padding:9px;width:min(420px,60%);border:1px solid #ddd}
+#blog small{display:block;margin:22px 0 10px}
+#blog h3{font-size:20px}
+#blog summary{cursor:pointer;font-weight:bold;margin-top:10px}
