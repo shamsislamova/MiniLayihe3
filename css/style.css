@@ -80,3 +80,10 @@ i,#social{font:normal 16px Icons}
 #blog small{display:block;margin:22px 0 10px}
 #blog h3{font-size:20px}
 #blog summary{cursor:pointer;font-weight:bold;margin-top:10px}
+.line{display:flex;align-items:center;gap:20px;flex-wrap:wrap;padding:14px 0;border-bottom:1px solid #ddd}
+.line img{width:76px}
+.line a:nth-child(2){flex:1;font-weight:bold}
+.panel .line{gap:10px;line-height:1.5;font-size:12px}
+.panel img{width:40px}
+#total,#lists>.button{margin-top:25px}
+#summary{margin-bottom:12px}
