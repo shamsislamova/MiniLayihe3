@@ -87,3 +87,27 @@ i,#social{font:normal 16px Icons}
 .panel img{width:40px}
 #total,#lists>.button{margin-top:25px}
 #summary{margin-bottom:12px}
+#details{display:grid;grid-template-columns:7fr 5fr;gap:40px}
+#gallery{display:grid;grid-template-columns:23% 73%;gap:4%;align-items:start}
+#thumbs{display:grid;gap:12px}
+#thumbs button,#frame{overflow:hidden;background:#e4e9ef}
+#thumbs button{aspect-ratio:1;border:1px solid transparent}
+#thumbs button[aria-pressed=true]{border-color:#e11515}
+#thumbs img,#large{width:100%;height:100%;object-fit:cover}
+#frame{aspect-ratio:3/4}
+#description h2{font-size:30px;color:#333}
+#stars{color:#edac16;letter-spacing:3px}
+#description h3{font-size:24px;color:#e11515}
+#description p{margin:18px 0}
+#colors{padding:0;border:0;margin:20px 0}
+#colors legend{font-weight:bold}
+#colors input{appearance:none;width:20px;height:20px;background:#51bd99;margin:8px;cursor:pointer}
+#colors label:nth-of-type(2) input{background:#83a931}
+#colors label:nth-of-type(3) input{background:#c8001e}
+#colors label:nth-of-type(4) input{background:#414141}
+#colors input:checked{outline:1px solid #333;outline-offset:3px}
+#buy,#actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:24px 0}
+#quantity{width:65px;text-align:center;padding:6px;border:1px solid #ddd}
+#more,#less{font-size:26px}
+#tabs{grid-column:1/-1;padding:24px 0;border-top:1px solid #ddd}
+#tabs button{font-weight:bold;text-transform:uppercase;margin:0 20px 16px 0}
