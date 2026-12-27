@@ -42,7 +42,32 @@
 <input hidden id="searchField" type="search" placeholder="Search..." aria-label="Search products">
 </div>
 </header>
-<main id="main"><section id="banner"><h1>Shop Page</h1></section><section id="catalog" class="wrap"></section>
+<main id="main"><section id="banner"><h1>Shop Page</h1></section><section id="catalog" class="wrap"><div class="grid"><article class="product" id="product-1">
+  <a href="product-details.html?id=1"><img src="images/product/1.jpg" alt="Holiday Candle"></a><span class="new">New</span>
+  <button class="heart" data-like="1" aria-label="Wishlist"><i>&#xf08a;</i></button>
+  <div class="caption"><div><h3><a href="product-details.html?id=1">Holiday Candle</a></h3><a href="shop.html">Catalog</a></div><strong>$38</strong></div>
+  <button class="button" data-add="1">Add to cart</button></article><article class="product" id="product-2">
+  <a href="product-details.html?id=2"><img src="images/product/2.jpg" alt="Christmas Tree"></a>
+  <button class="heart" data-like="2" aria-label="Wishlist"><i>&#xf08a;</i></button>
+  <div class="caption"><div><h3><a href="product-details.html?id=2">Christmas Tree</a></h3><a href="shop.html">Catalog</a></div><strong>$38</strong></div>
+  <button class="button" data-add="2">Add to cart</button></article><article class="product" id="product-3">
+  <a href="product-details.html?id=3"><img src="images/product/3.jpg" alt="Santa Claus Doll"></a>
+  <button class="heart" data-like="3" aria-label="Wishlist"><i>&#xf08a;</i></button>
+  <div class="caption"><div><h3><a href="product-details.html?id=3">Santa Claus Doll</a></h3><a href="shop.html">Catalog</a></div><strong>$38</strong></div>
+  <button class="button" data-add="3">Add to cart</button></article><article class="product" id="product-4">
+  <a href="product-details.html?id=4"><img src="images/product/4.jpg" alt="Holiday Cap"></a><span class="new">New</span>
+  <button class="heart" data-like="4" aria-label="Wishlist"><i>&#xf08a;</i></button>
+  <div class="caption"><div><h3><a href="product-details.html?id=4">Holiday Cap</a></h3><a href="shop.html">Catalog</a></div><strong>$38</strong></div>
+  <button class="button" data-add="4">Add to cart</button></article><article class="product" id="product-5">
+  <a href="product-details.html?id=5"><img src="images/product/5.jpg" alt="Holiday Doll"></a>
+  <button class="heart" data-like="5" aria-label="Wishlist"><i>&#xf08a;</i></button>
+  <div class="caption"><div><h3><a href="product-details.html?id=5">Holiday Doll</a></h3><a href="shop.html">Catalog</a></div><strong>$38</strong></div>
+  <button class="button" data-add="5">Add to cart</button></article><article class="product" id="product-6">
+  <a href="product-details.html?id=6"><img src="images/product/6.jpg" alt="Holiday Candle"></a>
+  <button class="heart" data-like="6" aria-label="Wishlist"><i>&#xf08a;</i></button>
+  <div class="caption"><div><h3><a href="product-details.html?id=6">Holiday Candle</a></h3><a href="shop.html">Catalog</a></div><strong>$38</strong></div>
+  <button class="button" data-add="6">Add to cart</button></article></div>
+<nav id="pagination" aria-label="Catalog pages"><button>1</button><button>2</button><button>3</button><button>4</button><button>5</button><button>6</button><button aria-label="Next">›</button></nav></section>
 </main>
 <footer id="footer">
 <div class="wrap" id="columns">
@@ -57,5 +82,5 @@
 <script src="js/main.js"></script>
 <script src="js/cart.js"></script>
 <script src="js/wishlist.js"></script>
-
+<script src="js/shop.js"></script>
 </body></html>
