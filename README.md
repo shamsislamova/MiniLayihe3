@@ -1,3 +1,12 @@
+# Mini Layihə 3 – Christ
+
+**Şəms İslamova**
+
+### GitHub
+https://github.com/shamsislamova/MiniLayihe3
+
+### Live Demo
+https://minilayihe3.vercel.app/
 # Christ – Yeni il hədiyyələri mağazası
 
 ## İşə salmaq
